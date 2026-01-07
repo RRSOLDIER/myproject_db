@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+</head>
+<body>
+
+    <h2>Add Student</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        Name:<br>
+        <input type="text" name="name"><br><br>
+
+        Age:<br>
+        <input type="number" name="age"><br><br>
+
+        Course:<br>
+        <input type="text" name="course"><br><br>
+
+        Email:<br>
+        <input type="email" name="email"><br><br>
+
+        <button type="submit">Save</button>
+    </form>
+
+    <br>
+    <a href="/view/">View Students</a>
+
+</body>
+</html>
+
